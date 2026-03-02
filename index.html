@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrestaFlow - Gestiona tu Negocio de Préstamos</title>
+    <meta name="description" content="Sistema profesional para gestionar préstamos, cobros y rutas. Control total desde la nube o modo local.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-hand-holding-usd"></i>
+                <span>PrestaFlow</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Características</a></li>
+                <li><a href="#pricing">Planes</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="loginBtn">Ingresar</button>
+                <button class="btn btn-primary" id="signupBtn">Comenzar Gratis</button>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Gestiona tu Negocio de Préstamos de Forma <span class="highlight">Profesional</span></h1>
+                <p class="hero-subtitle">Sistema completo de gestión de préstamos, cobros y rutas. Controla todo desde la nube o en modo local. Diseñado específicamente para República Dominicana.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-large" id="startFreeBtn">
+                        <i class="fas fa-rocket"></i> Comenzar Gratis - 30 Días
+                    </button>
+                    <button class="btn btn-secondary btn-large" id="downloadAppBtn">
+                        <i class="fas fa-download"></i> Descargar APK v1.0.74
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1250">0</span>
+                        <span class="stat-label">Negocios Activos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="45000">0</span>
+                        <span class="stat-label">Préstamos Gestionados</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">99.9</span>
+                        <span class="stat-label">Uptime Garantizado</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="app-mockup">
+                    <div class="app-screen">
+                        <div class="app-header">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Dashboard</span>
+                        </div>
+                        <div class="app-content">
+                            <div class="app-card">
+                                <div class="card-icon"><i class="fas fa-users"></i></div>
+                                <div class="card-info">
+                                    <span class="card-title">Clientes Activos</span>
+                                    <span class="card-value">248</span>
+                                </div>
+                            </div>
+                            <div class="app-card">
+                                <div class="card-icon"><i class="fas fa-money-bill-wave"></i></div>
+                                <div class="card-info">
+                                    <span class="card-title">Cobrado Hoy</span>
+                                    <span class="card-value">RD$ 45,230</span>
+                                </div>
+                            </div>
+                            <div class="app-card">
+                                <div class="card-icon"><i class="fas fa-route"></i></div>
+                                <div class="card-info">
+                                    <span class="card-title">Rutas Activas</span>
+                                    <span class="card-value">12</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="app-footer">
+                            <button class="app-btn active"><i class="fas fa-home"></i></button>
+                            <button class="app-btn"><i class="fas fa-users"></i></button>
+                            <button class="app-btn"><i class="fas fa-chart-bar"></i></button>
+                            <button class="app-btn"><i class="fas fa-cog"></i></button>
+                        </div>
+                    </div>
+                    <div class="app-frame"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Todo lo que Necesitas en un Solo Sistema</h2>
+                <p>Potente, flexible y fácil de usar</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h3>Multi-Modo</h3>
+                    <p>Trabaja en modo local, nube o híbrido. Tú decides cómo operar tu negocio.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Gestión de Clientes</h3>
+                    <p>Registra clientes con validación de cédula dominicana, fotos y documentos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-calculator"></i></div>
+                    <h3>Préstamos Inteligentes</h3>
+                    <p>Cálculo automático de cuotas, mora opcional y control de garantías.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Rutas de Cobro</h3>
+                    <p>Organiza rutas por día, asigna cobradores y optimiza tu operación.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>Reportes Avanzados</h3>
+                    <p>Dashboards en tiempo real, exportación Excel/PDF y análisis profundo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>App Móvil</h3>
+                    <p>Accede desde cualquier dispositivo: web, Android, iOS. Siempre conectado.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-cloud-sync"></i></div>
+                    <h3>Sincronización Automática</h3>
+                    <p>Trabaja offline y sincroniza cuando tengas conexión. Sin perder datos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-bell"></i></div>
+                    <h3>Notificaciones Push</h3>
+                    <p>Recordatorios de pago, alertas de mora y actualizaciones en tiempo real.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Seguridad Total</h3>
+                    <p>Encriptación de datos, backups automáticos y autenticación biométrica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Demo Section -->
+    <section class="app-demo">
+        <div class="section-container">
+            <div class="app-demo-content">
+                <div class="app-demo-text">
+                    <h2>Aplicación Móvil <span class="highlight">PrestaFlow</span></h2>
+                    <p class="demo-subtitle">Gestiona tu negocio desde cualquier lugar</p>
+                    <ul class="demo-features">
+                        <li><i class="fas fa-check-circle"></i> Interfaz intuitiva y rápida</li>
+                        <li><i class="fas fa-check-circle"></i> Cobros con un solo toque</li>
+                        <li><i class="fas fa-check-circle"></i> GPS integrado para rutas</li>
+                        <li><i class="fas fa-check-circle"></i> Escaneo de documentos</li>
+                        <li><i class="fas fa-check-circle"></i> Modo offline completo</li>
+                        <li><i class="fas fa-check-circle"></i> Notificaciones en tiempo real</li>
+                    </ul>
+                    <div class="app-badges">
+                        <button class="badge-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <small>Disponible en</small>
+                                <strong>Google Play</strong>
+                            </div>
+                        </button>
+                        <button class="badge-btn">
+                            <i class="fab fa-app-store-ios"></i>
+                            <div>
+                                <small>Descárgalo en</small>
+                                <strong>App Store</strong>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="app-demo-visual">
+                    <div class="phone-mockup">
+                        <div class="phone-frame">
+                            <div class="phone-screen">
+                                <!-- Screen 1: Login -->
+                                <div class="screen active" id="screen1">
+                                    <div class="screen-header">
+                                        <i class="fas fa-hand-holding-usd"></i>
+                                        <h3>PrestaFlow</h3>
+                                    </div>
+                                    <div class="screen-body">
+                                        <div class="login-form">
+                                            <input type="email" placeholder="Correo electrónico" class="input-field">
+                                            <input type="password" placeholder="Contraseña" class="input-field">
+                                            <button class="btn btn-primary btn-block">Iniciar Sesión</button>
+                                            <p class="forgot-link">¿Olvidaste tu contraseña?</p>
+                                        </div>
+                                    </div>
+                                    <div class="screen-footer">
+                                        <button class="nav-dot active" data-screen="1"></button>
+                                        <button class="nav-dot" data-screen="2"></button>
+                                        <button class="nav-dot" data-screen="3"></button>
+                                    </div>
+                                </div>
+                                <!-- Screen 2: Dashboard -->
+                                <div class="screen" id="screen2">
+                                    <div class="screen-header">
+                                        <span>Bienvenido, María</span>
+                                        <i class="fas fa-bell"></i>
+                                    </div>
+                                    <div class="screen-body">
+                                        <div class="stats-row">
+                                            <div class="mini-stat">
+                                                <span class="mini-value">RD$ 125K</span>
+                                                <span class="mini-label">Cobrado</span>
+                                            </div>
+                                            <div class="mini-stat">
+                                                <span class="mini-value">45</span>
+                                                <span class="mini-label">Pendientes</span>
+                                            </div>
+                                        </div>
+                                        <div class="quick-actions">
+                                            <button class="action-btn"><i class="fas fa-plus"></i><small>Nuevo Préstamo</small></button>
+                                            <button class="action-btn"><i class="fas fa-user-plus"></i><small>Nuevo Cliente</small></button>
+                                            <button class="action-btn"><i class="fas fa-map"></i><small>Ruta Hoy</small></button>
+                                        </div>
+                                        <div class="recent-list">
+                                            <h4>Cobros Recientes</h4>
+                                            <div class="list-item">
+                                                <div class="item-avatar">JG</div>
+                                                <div class="item-info">
+                                                    <span class="item-name">Juan García</span>
+                                                    <span class="item-date">Hoy, 10:30 AM</span>
+                                                </div>
+                                                <span class="item-amount">+RD$ 2,500</span>
+                                            </div>
+                                            <div class="list-item">
+                                                <div class="item-avatar">MP</div>
+                                                <div class="item-info">
+                                                    <span class="item-name">María Pérez</span>
+                                                    <span class="item-date">Ayer, 3:15 PM</span>
+                                                </div>
+                                                <span class="item-amount">+RD$ 1,800</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="screen-footer">
+                                        <button class="nav-dot" data-screen="1"></button>
+                                        <button class="nav-dot active" data-screen="2"></button>
+                                        <button class="nav-dot" data-screen="3"></button>
+                                    </div>
+                                </div>
+                                <!-- Screen 3: Collections Route -->
+                                <div class="screen" id="screen3">
+                                    <div class="screen-header">
+                                        <span>Ruta de Cobro</span>
+                                        <i class="fas fa-filter"></i>
+                                    </div>
+                                    <div class="screen-body">
+                                        <div class="map-placeholder">
+                                            <i class="fas fa-map-marked-alt"></i>
+                                            <p>Mapa de rutas integrado</p>
+                                        </div>
+                                        <div class="route-list">
+                                            <div class="route-item active">
+                                                <div class="route-marker">1</div>
+                                                <div class="route-info">
+                                                    <span class="route-name">Carlos Mendoza</span>
+                                                    <span class="route-address">C/ Duarte #45, Santiago</span>
+                                                </div>
+                                                <span class="route-amount">RD$ 3,200</span>
+                                            </div>
+                                            <div class="route-item">
+                                                <div class="route-marker">2</div>
+                                                <div class="route-info">
+                                                    <span class="route-name">Ana Rodríguez</span>
+                                                    <span class="route-address">Av. 27 de Febrero, SD</span>
+                                                </div>
+                                                <span class="route-amount">RD$ 1,500</span>
+                                            </div>
+                                            <div class="route-item">
+                                                <div class="route-marker">3</div>
+                                                <div class="route-info">
+                                                    <span class="route-name">Luis Martínez</span>
+                                                    <span class="route-address">C/ El Sol #12, La Vega</span>
+                                                </div>
+                                                <span class="route-amount">RD$ 4,100</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="screen-footer">
+                                        <button class="nav-dot" data-screen="1"></button>
+                                        <button class="nav-dot" data-screen="2"></button>
+                                        <button class="nav-dot active" data-screen="3"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="phone-btn prev-screen"><i class="fas fa-chevron-left"></i></button>
+                        <button class="phone-btn next-screen"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Elige el Plan Perfecto para tu Negocio</h2>
+                <p>Compromiso mínimo de 3 meses. Pago anticipado por mejor valor.</p>
+                <div class="pricing-toggle">
+                    <button class="toggle-btn active" data-period="3">3 Meses</button>
+                    <button class="toggle-btn" data-period="12">12 Meses <span class="badge">Mejor valor</span></button>
+                </div>
+            </div>
+            <div class="pricing-grid">
+                <!-- Trial Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Trial</h3>
+                        <div class="plan-price">
+                            <span class="price">Gratis</span>
+                            <span class="period">7 días de prueba</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Hasta 10 clientes</li>
+                        <li><i class="fas fa-check"></i> Hasta 25 préstamos</li>
+                        <li><i class="fas fa-check"></i> 1 cobrador</li>
+                        <li><i class="fas fa-check"></i> Modo local solamente</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sin reportes PDF</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sin sincronización en nube</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block">Probar 7 Días</button>
+                </div>
+                
+                <!-- Starter Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Starter</h3>
+                        <div class="plan-price">
+                            <span class="price">$72</span>
+                            <span class="period">/trimestre</span>
+                            <span class="monthly">$24/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Hasta 30 clientes</li>
+                        <li><i class="fas fa-check"></i> Hasta 150 préstamos</li>
+                        <li><i class="fas fa-check"></i> 2 cobradores</li>
+                        <li><i class="fas fa-check"></i> Sincronización en nube</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sin reportes PDF</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sin multidispositivo</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block">Comenzar Ahora</button>
+                </div>
+                
+                <!-- Professional Plan - Popular -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Más Popular</div>
+                    <div class="plan-header">
+                        <h3>Profesional</h3>
+                        <div class="plan-price">
+                            <span class="price">$141</span>
+                            <span class="period">/trimestre</span>
+                            <span class="monthly">$47/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Hasta 250 clientes</li>
+                        <li><i class="fas fa-check"></i> Hasta 1,000 préstamos</li>
+                        <li><i class="fas fa-check"></i> 10 cobradores</li>
+                        <li><i class="fas fa-check"></i> Todos los modos</li>
+                        <li><i class="fas fa-check"></i> Reportes premium PDF</li>
+                        <li><i class="fas fa-check"></i> Soporte prioritario</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block">Comenzar Ahora</button>
+                </div>
+                
+                <!-- Business Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Business</h3>
+                        <div class="plan-price">
+                            <span class="price">$474</span>
+                            <span class="period">/semestre</span>
+                            <span class="monthly">$79/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Hasta 500 clientes</li>
+                        <li><i class="fas fa-check"></i> Hasta 2,500 préstamos</li>
+                        <li><i class="fas fa-check"></i> 20 cobradores</li>
+                        <li><i class="fas fa-check"></i> Acceso a API</li>
+                        <li><i class="fas fa-check"></i> Reportes personalizados</li>
+                        <li><i class="fas fa-check"></i> Soporte 24/7</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block">Comenzar Ahora</button>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Enterprise</h3>
+                        <div class="plan-price">
+                            <span class="price">$1,497</span>
+                            <span class="period">/año</span>
+                            <span class="monthly">$124.75/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Clientes ilimitados</li>
+                        <li><i class="fas fa-check"></i> Préstamos ilimitados</li>
+                        <li><i class="fas fa-check"></i> Cobradores ilimitados</li>
+                        <li><i class="fas fa-check"></i> Dispositivos ilimitados</li>
+                        <li><i class="fas fa-check"></i> API completa + Webhooks</li>
+                        <li><i class="fas fa-check"></i> Soporte premium 24/7</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block">Contactar Ventas</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Lo que Dicen Nuestros Clientes</h2>
+                <p>Historias reales de éxito</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"PrestaFlow transformó completamente mi negocio. Antes perdía horas en Excel, ahora todo está automatizado. Increíble sistema."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MG</div>
+                        <div class="author-info">
+                            <span class="author-name">María González</span>
+                            <span class="author-company">Prestamos RD, Santo Domingo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"El sistema de rutas de cobro es genial. Mis cobradores ahora son mucho más eficientes y no se pierden. El soporte es excelente."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JP</div>
+                        <div class="author-info">
+                            <span class="author-name">Juan Pérez</span>
+                            <span class="author-company">Financiera El Sol, Santiago</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"Llevo 3 meses usando PrestaFlow y no puedo estar más satisfecho. Los reportes son clarísimos y la app móvil funciona perfecto."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CJ</div>
+                        <div class="author-info">
+                            <span class="author-name">Carmen Jiménez</span>
+                            <span class="author-company">Créditos Express, La Vega</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>¿Tienes Preguntas?</h2>
+                <p>Aquí están las respuestas más comunes</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Necesito instalar algo en mi computadora?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. PrestaFlow funciona 100% en la nube desde tu navegador. También tenemos app móvil para Android e iOS. Si prefieres, puedes usar el modo local sin internet.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué pasa si no tengo internet?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Puedes trabajar en modo local u offline. Todos los datos se guardan en tu dispositivo y se sincronizan automáticamente cuando recuperas conexión.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cómo funciona el período de prueba?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Obtienes 30 días completamente gratis con el plan Trial. No necesitas tarjeta de crédito para empezar. Puedes actualizar a un plan pago en cualquier momento.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Mis datos están seguros?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutamente. Usamos encriptación de nivel bancario, backups automáticos diarios y servidores seguros. Tus datos están protegidos 24/7.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Puedo cambiar de plan después?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, puedes actualizar o bajar de plan en cualquier momento. Los cambios se reflejan inmediatamente y solo pagas la diferencia prorrateada.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Ofrecen soporte técnico?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí. Todos los planes incluyen soporte por correo y chat. Los planes Profesional y Empresarial tienen soporte prioritario y atención telefónica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>¿Listo para Empezar?</h2>
+                    <p class="contact-subtitle">Contáctanos y te ayudamos a elegir el mejor plan</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>+1 (809) 555-1234</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@prestaflow.do</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <p>+1 (809) 555-5678</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono / WhatsApp</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="plan">¿Qué plan te interesa?</label>
+                        <select id="plan" name="plan">
+                            <option value="trial">Trial - 30 días Gratis</option>
+                            <option value="starter">Starter - $72/trimestre</option>
+                            <option value="professional" selected>Profesional - $141/trimestre</option>
+                            <option value="business">Business - $474/semestre</option>
+                            <option value="enterprise">Enterprise - $1,497/año</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje (Opcional)</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block btn-large">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <span>PrestaFlow</span>
+                </div>
+                <p>Gestión inteligente de préstamos para negocios en República Dominicana.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Producto</h4>
+                    <a href="#features">Características</a>
+                    <a href="#pricing">Planes y Precios</a>
+                    <a href="#">Descargar App</a>
+                    <a href="#">Integraciones</a>
+                </div>
+                <div class="link-column">
+                    <h4>Empresa</h4>
+                    <a href="#">Sobre Nosotros</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Carreras</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+                <div class="link-column">
+                    <h4>Soporte</h4>
+                    <a href="#faq">Preguntas Frecuentes</a>
+                    <a href="#">Centro de Ayuda</a>
+                    <a href="#">Documentación</a>
+                    <a href="#">Estado del Sistema</a>
+                </div>
+                <div class="link-column">
+                    <h4>Legal</h4>
+                    <a href="#">Términos de Servicio</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Política de Cookies</a>
+                    <a href="#">GDPR</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 PrestaFlow. Todos los derechos reservados. | Hecho con ❤️ en República Dominicana</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close" id="mobileClose">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="mobile-nav-links">
+            <li><a href="#features">Características</a></li>
+            <li><a href="#pricing">Planes</a></li>
+            <li><a href="#testimonials">Testimonios</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <div class="mobile-actions">
+            <button class="btn btn-outline btn-block">Ingresar</button>
+            <button class="btn btn-primary btn-block">Comenzar Gratis</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Mensaje enviado correctamente</span>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
